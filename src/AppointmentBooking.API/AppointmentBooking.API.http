@@ -1,0 +1,11 @@
+@AppointmentBooking.API_HostAddress = http://localhost:5029
+
+### Create an appointment
+POST {{AppointmentBooking.API_HostAddress}}/api/Appointments
+Content-Type: application/json
+
+{
+  "customerName": "Jane Smith",
+  "serviceName": "Consultation",
+  "appointmentDate": "2030-01-15T10:00:00"
+}
